@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "createdAt": "2026-04-28T00:00:00Z",
+    "updatedAt": "2026-04-28T00:00:00Z",
+    "version": "1.0",
+    "plaidVersion": "1.0"
+  },
+  "creator": {
+    "name": "Suresh",
+    "expertise": "App developer with experience across multiple software products and R&D projects",
+    "background": "Suresh is a builder who has developed multiple applications across different domains. He noticed a persistent gap in the market: desktop users — whether giving presentations, doing accessibility-dependent work, or working with dense content — have no polished, cross-platform loupe tool that feels modern and gives them real control over how they magnify their screen. The built-in OS tools are primitive, the third-party options are either Windows-only or buried inside expensive accessibility suites. Suresh wants to build the tool that should have existed a decade ago: a lightweight, cross-platform, beautifully minimal screen magnifier with shape-switching, smart zoom presets, and a freemium model that gets real users in the door fast."
+  },
+  "purpose": {
+    "whoYouHelp": "Professionals giving presentations, accessibility users with low vision, power users (developers, designers, researchers) who regularly work with dense or small-text content on Windows desktops — with Mac support to follow",
+    "problemYouSolve": "Desktop users have no modern, lightweight magnifier that lets them quickly switch between circular and rectangular zoom zones, pin a magnified region, or customize the loupe experience. Built-in OS tools are basic; third-party tools are Windows-only, ugly, or locked behind expensive accessibility suites.",
+    "desiredTransformation": "Any desktop user — from a presenter mid-slide to an accessibility user reading fine print — can instantly summon a crisp, customizable magnifier lens in the shape and zoom level they need, without changing their workflow or installing a heavy suite.",
+    "whyYou": "Suresh has built multiple apps and understands the pain of desktop productivity gaps firsthand. He has seen the accessibility community underserved by slow-moving enterprise toolmakers and wants to ship something that genuinely helps everyday users — not just a feature checkbox in a $600 suite."
+  },
+  "product": {
+    "name": "LoupeX",
+    "oneLiner": "LoupeX is a lightweight Windows magnifier that lets you hover a circular or rectangular zoom lens over any screen content — instantly, beautifully, for free.",
+    "howItWorks": "The user activates LoupeX with a global hotkey or tray icon. A floating loupe appears under their cursor — circular by default. They scroll to zoom in or out, press a key to toggle shape (circle or rectangle), and move the cursor to magnify any area of the screen. They can freeze the loupe in place, adjust its size and border, and in Pro mode: run OCR on the zoomed zone, pin multiple loupes, and save custom zoom presets.",
+    "keyCapabilities": [
+      "Circular and rectangular loupe zone with instant on-the-fly shape toggle",
+      "Smooth zoom from 2x to 16x via scroll wheel with configurable zoom step",
+      "Freeze and pin mode — lock a magnified zone in place while working elsewhere",
+      "Customizable loupe appearance: size, border color, border thickness, opacity of surrounding dim",
+      "Global hotkey activation from any app — works on webpages, PowerPoint, Word, PDFs, and any Windows surface"
+    ],
+    "platform": "desktop",
+    "marketDifferentiation": "Unlike OneLoupe (no shape toggle, no Mac, no freeze), ZoomIt (fullscreen only, no floating loupe), or ZoomText (expensive accessibility suite), LoupeX is the only lightweight desktop magnifier that combines shape-switching, freeze mode, and a modern cross-platform foundation — all with a freemium model that gets it into accessibility and presentation communities fast.",
+    "magicMoment": "A user is mid-presentation or mid-document and presses their hotkey. A crisp circular loupe appears exactly where their cursor is. They scroll to zoom in, press Tab to switch it to a rectangle to frame a table, and freeze it in the corner of their screen. They smile — this is exactly what they needed and it just worked."
+  },
+  "audience": {
+    "primaryUser": "Alex, 38, a senior project manager who gives 3-4 internal presentations per week using PowerPoint on a Windows laptop connected to a large monitor. Alex has mild astigmatism and often struggles to point out fine print, small chart labels, or dense table cells during presentations. Alex currently uses Ctrl+scroll to zoom in browsers but has nothing that works across PowerPoint and PDFs. Alex is tech-comfortable but not a developer, and wants a tool that activates instantly without interrupting flow.",
+    "secondaryUsers": [
+      "Accessibility users with low vision who need a lightweight, always-available magnifier that doesn't require purchasing ZoomText or a full suite — free tier covers daily reading needs",
+      "Developers and designers who need to inspect fine UI details, pixel-level layouts, or small code annotations on screen during demos or code reviews",
+      "Educators and trainers who present on-screen content to a class or remote audience and need to draw attention to specific zones without switching applications"
+    ],
+    "currentAlternatives": "Windows built-in Magnifier (basic, fullscreen/docked only, no shape control), ZoomIt by Microsoft (presentation-focused but fullscreen zoom, no floating loupe, no shape toggle), OneLoupe (circular only, Windows only, last updated years ago), ZoomText / SuperNova (expensive $500+ accessibility suites with far more than users need), macOS Magnifier (iPhone-style, not available on Windows, limited customization)",
+    "frustrations": "Existing tools either take over the whole screen (Windows Magnifier in fullscreen mode), require a clunky hotkey workflow with no shape control (ZoomIt), look outdated and abandoned (OneLoupe), or cost hundreds of dollars for enterprise accessibility features most users don't need. None let you switch between a circular loupe and a rectangular zone on the fly. None have a freeze/pin mode that lets you keep a magnified region visible while you work elsewhere."
+  },
+  "business": {
+    "revenueModel": "freemium",
+    "initialGoal": "Within 90 days: get LoupeX into the hands of accessibility communities (r/blind, r/lowvision, accessibility forums) and presentation communities (r/powerpoint, LinkedIn presenter groups), collect qualitative feedback from 50+ users, and validate which Pro features (OCR, multi-loupe, presets) drive upgrade intent",
+    "sixMonthVision": "500+ active users, 5-10% converted to Pro ($4.99/month or $29 one-time), featured in at least one accessibility or productivity newsletter, and a Mac build shipped. MRR target: $300-600.",
+    "constraints": "Solo developer building part-time. Budget: minimal — free tiers where possible. Strong on desktop app development. Needs Tauri v2 + Rust for screen capture, React/TypeScript for settings UI. No paid ad budget — community-led GTM only.",
+    "goToMarket": "Community-first launch: post in accessibility subreddits (r/blind, r/lowvision, r/accessibility), presentation communities (r/powerpoint, LinkedIn), and developer communities. Submit to Product Hunt. Reach out to accessibility bloggers and YouTubers for reviews. Emphasize free tier for accessibility users as a values statement."
+  },
+  "feeling": {
+    "brandPersonality": "The sharp, quiet professional — like a Sysinternals or PowerToys tool. No fluff, no marketing speak, no splash screens. Just a tool that works instantly and respects your workflow. Understated confidence. The kind of tool a developer recommends to a non-developer friend.",
+    "visualMood": "Dark, minimal, precision-focused. Think Windows PowerToys meets a high-end developer tool. Clean dark UI for the settings panel. The loupe itself has a subtle frosted-glass border — functional, not decorative. Every pixel earns its place.",
+    "toneOfVoice": "Terse, helpful, respectful of the user's intelligence. No exclamation marks. No 'Awesome!'. Clear, direct labels. Error messages that tell you what happened and what to do, not just 'Something went wrong.'",
+    "antiPatterns": "Never feel bloated — no splash screens, no onboarding carousels, no feature tours unless requested. Never feel childish — no rounded cartoon icons, no color explosions, no confetti. Never feel enterprise-locked — no 'Contact Sales' gates, no mandatory account creation for free tier. Never interrupt the user's workflow with update nags or upgrade prompts mid-use."
+  },
+  "techStack": {
+    "appType": "desktop",
+    "frontend": {
+      "choice": "React + TypeScript (via Tauri v2 webview)",
+      "rationale": "Settings panel and overlay UI rendered in a Tauri webview. React gives component reuse, TypeScript ensures correctness. Vite for fast builds. Tailwind for consistent design tokens."
+    },
+    "backend": {
+      "choice": "Rust (Tauri v2 core)",
+      "rationale": "Tauri v2 Rust backend handles global hotkey registration, screen capture via Windows Magnification API, system tray, window management, and OS-level integration. Rust gives safety and performance for real-time screen rendering."
+    },
+    "database": {
+      "choice": "Local JSON config file (no external database)",
+      "rationale": "User settings (zoom level, shape preference, hotkeys, loupe size, color, Pro license key) are stored as a local JSON config file managed by Tauri's file system API. No cloud database needed for v1 — the app is local-first."
+    },
+    "auth": {
+      "choice": "None for free tier; license key validation for Pro",
+      "rationale": "Free tier requires no account. Pro tier uses a license key (generated and validated via Polar or Gumroad) stored locally. No account creation required — eliminates friction for accessibility users."
+    },
+    "payments": {
+      "choice": "Polar",
+      "rationale": "Polar handles one-time purchase and subscription for Pro tier. Developer-friendly, supports license key generation for desktop apps, generous free tier, simple webhook integration."
+    }
+  },
+  "tooling": {
+    "codingAgent": "cursor"
+  }
+}
